@@ -1,0 +1,3 @@
+# OLYSSIPO catalogue registry — one JSON record per edition.
+# Empty until the NLB ISBN block is registered; placeholder-block
+# allocations must never be treated as real ISBNs.
