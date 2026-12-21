@@ -1,0 +1,8 @@
+[package]
+name = "olyssipo"
+version = "0.1.0"
+edition = "2021"
+description = "OLYSSIPO Publishing platform core: ISBN allocation, catalogue registry, royalty splits, ONIX-like export"
+license-file = "LICENSE"
+
+[dependencies]
