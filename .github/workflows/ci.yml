@@ -1,0 +1,13 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test --locked 2>/dev/null || cargo test
+      - run: cargo run -- validate 978-0-306-40615-7
+      - run: cargo run -- royalty --list-cents 999
