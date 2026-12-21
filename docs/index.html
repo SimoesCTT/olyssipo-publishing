@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OLYSSIPO Publishing — Publish your book, keep your rights</title>
+<meta name="description" content="OLYSSIPO Publishing: ISBN, production, distribution to major retailers and libraries, transparent royalty splits. Authors keep copyright.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">OLYSSIPO <span>Publishing</span></div>
+  <nav><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#submit">Submit</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Publish your book.<br>Keep your rights.</h1>
+    <p>OLYSSIPO is a publishing house for independent authors. We assign your ISBN under our publisher block, produce your ebook and print editions, distribute them to the major retailers and library platforms, and show you exactly how every sale is split. You keep copyright. Always.</p>
+    <a class="cta" href="#submit">Submit your book</a>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Submit.</strong> Tell us about your book below. We review fit and reply with a publishing quote.</li>
+      <li><strong>Production.</strong> Editing guidance, cover, EPUB and print-ready PDF, metadata and your own ISBN — one per format.</li>
+      <li><strong>Distribution.</strong> Your book goes to Amazon, Apple Books, Kobo, Google Play Books, Barnes &amp; Noble, Bookshop.org, Tolino and library platforms including OverDrive.</li>
+      <li><strong>Royalties.</strong> Transparent split on every sale: retailer share, distribution share, then author and publisher shares agreed up front. No hidden deductions.</li>
+    </ol>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <p class="note">Publishing packages are quoted per book after review. Indicative tiers below are being finalised — your quote is confirmed in writing before any payment.</p>
+    <div class="tiers">
+      <div class="tier"><h3>Ebook</h3><p class="price">TBC</p><p>ISBN, EPUB production, cover, wide ebook distribution, royalty dashboard.</p></div>
+      <div class="tier featured"><h3>Ebook + Print</h3><p class="price">TBC</p><p>Everything in Ebook, plus paperback ISBN, print production and print-on-demand distribution.</p></div>
+      <div class="tier"><h3>Full Service</h3><p class="price">TBC</p><p>Everything above, plus editorial work, launch promotion and library outreach.</p></div>
+    </div>
+  </section>
+
+  <section id="submit">
+    <h2>Submit your book</h2>
+    <p class="note"><strong>Do not upload your manuscript here.</strong> This form records your book's details only. We will contact you with a private upload route after review.</p>
+    <form id="submission-form">
+      <label>Your name <input name="author" required autocomplete="name"></label>
+      <label>Email <input name="email" type="email" required autocomplete="email"></label>
+      <label>Book title <input name="title" required></label>
+      <label>Language <input name="language" value="en" required></label>
+      <label>Formats
+        <select name="format">
+          <option value="ebook">Ebook</option>
+          <option value="ebook+paperback">Ebook + paperback</option>
+          <option value="paperback">Paperback only</option>
+          <option value="audiobook">Audiobook</option>
+        </select>
+      </label>
+      <label>Approximate word count <input name="word_count" type="number" min="0"></label>
+      <label>About the book <textarea name="description" rows="5" required placeholder="Genre, audience, what makes it worth reading. No manuscript text."></textarea></label>
+      <div class="actions">
+        <button type="submit">Download submission file</button>
+        <button type="button" id="issue-btn">Open submission on GitHub</button>
+      </div>
+      <p class="note">The submission file is a small JSON record you can email to us. The GitHub option opens a public issue with the same details — use it only if you are comfortable with the book details being public.</p>
+    </form>
+  </section>
+</main>
+<footer>
+  <p>OLYSSIPO Publishing · Authors retain copyright in their works.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
