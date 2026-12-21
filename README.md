@@ -15,14 +15,16 @@ pipes (Draft2Digital, IngramSpark) behind the scenes.
 Phase 1 (GitHub only) — see [ARCHITECTURE.md](ARCHITECTURE.md) for
 what runs now, its limits, and the Phase 2 server plan.
 
-Placeholders awaiting Americo's decisions:
+Current status notes:
 
 - **ISBN block:** `config/publisher.conf` holds a placeholder prefix.
   Real ISBNs start only after NLB publisher registration allocates the
   OLYSSIPO block. Numbers from the placeholder are not real ISBNs.
-- **Pricing:** portal tiers are marked TBC. Proposed structure for
-  decision: Ebook / Ebook+Print / Full Service one-off publishing
-  fees, plus the royalty split below. No price is final until set here.
+- **Pricing:** set on 2026-12-21 after a market check — Ebook
+  US$299, Ebook + Print US$499, Full Service US$999; regional Malay
+  and Portuguese educational/community titles US$149 / US$249.
+  First five accepted authors: 50% off the package fee for
+  testimonial rights. See [PRICING.md](PRICING.md).
 - **Royalty split default:** retailer 30% of list, distribution pipe
   10% (0% on direct channels), remainder split 70% author /
   30% OLYSSIPO. Configurable per title.
